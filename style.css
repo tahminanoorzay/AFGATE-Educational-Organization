@@ -25,3 +25,23 @@ body {
   border-left-style: solid;
   border-color: #d46d18;
 }
+h3 + p {
+  padding: 10px;
+  background-color: #eed1ba;
+  color: #a52a2a;
+}
+h4 ~ p {
+  background-color: #a4dbc4;
+  padding: 10px;
+}
+.box-model {
+  padding: 20px;
+  background-color: #c78f45;
+  color: #fff;
+}
+#footer {
+  background-color: #0e0e58;
+  color: #f0f8ff;
+  padding: 2px;
+  text-align: center;
+}
